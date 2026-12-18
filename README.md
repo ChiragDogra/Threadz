@@ -1,4 +1,4 @@
-# Threadz - Complete T-shirt Design and E-commerce Platform
+# Threadz - Platform that helps artists to monetize their art through fashion and let fans wear their favorite artist's art
 
 Threadz is a full-stack web application for designing, customizing, and selling t-shirts online. Built with modern technologies including FastAPI, Next.js, React, and PostgreSQL.
 
